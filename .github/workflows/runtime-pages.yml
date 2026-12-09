@@ -1,0 +1,69 @@
+name: Publish Greytide web runtime
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Web runtime release tag
+        required: true
+        type: string
+      previous_version:
+        description: Runtime tag currently used by the official site, if any
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: greytide-web-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Download and verify runtime
+        env:
+          PREVIEW_VERSION: ${{ inputs.version }}
+          PREVIOUS_PREVIEW_VERSION: ${{ inputs.previous_version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          download_runtime() {
+            local version="$1" scratch url
+            [[ "$version" =~ ^preview-[a-f0-9]{12}$ ]]
+            scratch="$(mktemp -d)"
+            url="https://github.com/ice43/greytide-web-preview/releases/download/${version}"
+            for name in runtime.tar runtime.sha256; do
+              curl --fail --silent --show-error --location --retry 3 --retry-all-errors \
+                   --connect-timeout 20 --max-time 360 --output "$scratch/$name" "$url/$name"
+            done
+            (cd "$scratch" && sha256sum --check runtime.sha256)
+            mkdir -p "site/runtime/$version"
+            tar -xf "$scratch/runtime.tar" -C "site/runtime/$version" --no-same-owner --no-same-permissions
+            local build="site/runtime/$version/Build" loader
+            for loader in "$build"/*.loader.js; do
+              test -s "$loader"
+              test -s "${loader%.loader.js}.data.unityweb"
+              test -s "${loader%.loader.js}.framework.js.unityweb"
+              test -s "${loader%.loader.js}.wasm.unityweb"
+            done
+          }
+          download_runtime "$PREVIEW_VERSION"
+          if [[ -n "$PREVIOUS_PREVIEW_VERSION" && "$PREVIOUS_PREVIEW_VERSION" != "$PREVIEW_VERSION" ]]; then
+            download_runtime "$PREVIOUS_PREVIEW_VERSION"
+          fi
+          test "$(du -sb site | cut -f1)" -lt 1000000000
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deploy
