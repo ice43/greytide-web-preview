@@ -1,0 +1,63 @@
+name: Publish verified trial download segments
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Existing verified WebGL release tag
+        required: true
+        type: string
+      archive_sha256:
+        description: SHA-256 from the verified build
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: greytide-runtime-transfer
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Split the verified WebGL archive
+        env:
+          PREVIEW_VERSION: ${{ inputs.version }}
+          ARCHIVE_SHA256: ${{ inputs.archive_sha256 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$PREVIEW_VERSION" =~ ^preview-[a-f0-9]{12}$ ]]
+          [[ "$ARCHIVE_SHA256" =~ ^[a-f0-9]{64}$ ]]
+          stage="$RUNNER_TEMP/trial-transfer"
+          mkdir -p "$stage/build"
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 20 --max-time 300 \
+            "https://github.com/ice43/greytide-web-preview/releases/download/$PREVIEW_VERSION/runtime.tar" \
+            --output "$stage/runtime.tar"
+          printf '%s  %s\n' "$ARCHIVE_SHA256" "$stage/runtime.tar" | sha256sum --check
+          tar -xf "$stage/runtime.tar" -C "$stage/build" --no-same-owner --no-same-permissions Build
+          node checks/prepare-runtime-transfer.mjs "$stage/build/Build" "$stage/distribution" "$PREVIEW_VERSION"
+      - name: Publish distribution at a new immutable revision
+        env:
+          PREVIEW_VERSION: ${{ inputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch="transfer-$PREVIEW_VERSION"
+          existing="$(git ls-remote origin "refs/heads/$branch")"
+          if [[ -n "$existing" ]]; then
+            echo "Distribution already exists at $existing"
+            exit 0
+          fi
+          git switch --orphan "$branch"
+          cp -R "$RUNNER_TEMP/trial-transfer/distribution/." .
+          git add -- parts transfer.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m "Distribute verified WebGL segments for $PREVIEW_VERSION"
+          git push origin "HEAD:refs/heads/$branch"
+          git rev-parse HEAD
