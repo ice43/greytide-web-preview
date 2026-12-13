@@ -15,13 +15,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Install the pinned browser test runner
+      - name: Use the installed Chrome and pinned Playwright client
         run: |
-          npm install --no-save --no-package-lock playwright@1.56.1
-          npx playwright install --with-deps chromium
+          google-chrome --version
+          npm install --no-save --no-package-lock playwright-core@1.56.1
       - name: Load the public release and play chapter six
         env:
-          GREYTIDE_PLAYWRIGHT_PATH: playwright
+          GREYTIDE_PLAYWRIGHT_PATH: playwright-core
         run: node checks/verify-preview.cjs --public --oathbridge --entry-smoke
       - name: Keep the browser test result
         if: always()

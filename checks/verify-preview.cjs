@@ -121,7 +121,7 @@ async function verify() {
   if (!origin) await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
   const address = origin ?? `http://127.0.0.1:${server.address().port}/`;
   const browser = await chromium.launch({
-    channel: process.env.CI ? undefined : browserChannel,
+    channel: browserChannel,
     headless: true,
     args: ["--mute-audio", "--disable-background-networking", "--enable-unsafe-swiftshader",
       ...(http1Diagnostic ? ["--disable-http2", "--disable-quic"] : [])],
