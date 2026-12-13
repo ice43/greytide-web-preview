@@ -1,0 +1,386 @@
+{
+  "version": "preview-6ee4241eefbe",
+  "files": [
+    {
+      "name": "build-preview-v2.data.unityweb",
+      "bytes": 470612476,
+      "sha256": "3ed315db6453a61346fb8a96b84480fa50a0d12bf87d833e4e657352d7858230",
+      "parts": [
+        {
+          "name": "build-preview-v2.data.unityweb.000.bin",
+          "offset": 0,
+          "bytes": 8388608,
+          "sha256": "ac31028be9b979d023417439c16b003ff0d9da0499c5074bcad68fb3dc4710f5"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.001.bin",
+          "offset": 8388608,
+          "bytes": 8388608,
+          "sha256": "f9701db5c47aa38c7f0041b704d393bead11b636902bbb8b9baf62da6f587030"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.002.bin",
+          "offset": 16777216,
+          "bytes": 8388608,
+          "sha256": "20c22eeea44ad3a6c6367ada56e4adf06cc953723135b481c3a42b98207f7d53"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.003.bin",
+          "offset": 25165824,
+          "bytes": 8388608,
+          "sha256": "107254cba610c2614129cc28ddeba69edad5fdc9a121639c1cce11e5ca270ae6"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.004.bin",
+          "offset": 33554432,
+          "bytes": 8388608,
+          "sha256": "0cba525e1201f0029fb2c7023775fdd6a7d0eace43437d0c915b38d17205018e"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.005.bin",
+          "offset": 41943040,
+          "bytes": 8388608,
+          "sha256": "34efeec068e7e957c9f6482981eacadcfe5254ec6ac4449ce5c2161acd055e0d"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.006.bin",
+          "offset": 50331648,
+          "bytes": 8388608,
+          "sha256": "c029a33c596e9778a3b20e7818c3601dce374678ccd98eed5346745879d8540e"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.007.bin",
+          "offset": 58720256,
+          "bytes": 8388608,
+          "sha256": "99dfad86688982e90c9508daa149fb81365d00b71621d2089f08280337134b17"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.008.bin",
+          "offset": 67108864,
+          "bytes": 8388608,
+          "sha256": "de65bbbd63713a74abdc21467b87f14aaaff30bbfb613f106d597893f59b6f5b"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.009.bin",
+          "offset": 75497472,
+          "bytes": 8388608,
+          "sha256": "6be929df0a99addea304e03903e81e8bba29b7878bab8117d6c1fd832a7effc5"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.010.bin",
+          "offset": 83886080,
+          "bytes": 8388608,
+          "sha256": "3790b5b17261c357ace6e7e948a1389636e2ed5926f4d9e0d8097fa0e92fcba3"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.011.bin",
+          "offset": 92274688,
+          "bytes": 8388608,
+          "sha256": "9e5804063bde881fdcfd7750cc57ca43a219fd5d1af79ed69cdf55317c37564a"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.012.bin",
+          "offset": 100663296,
+          "bytes": 8388608,
+          "sha256": "763558dafa5b28f75a7f3677838ba6d8aacdaef226cdfcc43577b5eb67cf0859"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.013.bin",
+          "offset": 109051904,
+          "bytes": 8388608,
+          "sha256": "f3a9ae378ccfdd32ad0b8075670c4ddcea68984e36ca7bbab552390bf1d76eeb"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.014.bin",
+          "offset": 117440512,
+          "bytes": 8388608,
+          "sha256": "5c6778382d36b73d8ac50923873739cfd84caf4d2c22aa97626ee6ca6832c113"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.015.bin",
+          "offset": 125829120,
+          "bytes": 8388608,
+          "sha256": "942d7af9270997b551a79cbddb383b785b7f82ba23e317bb220b3172380290a5"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.016.bin",
+          "offset": 134217728,
+          "bytes": 8388608,
+          "sha256": "b4d73aef032d2cd0e33a51be420ad1dc0b5a4b365f85616bcce6a2e64abf6cd8"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.017.bin",
+          "offset": 142606336,
+          "bytes": 8388608,
+          "sha256": "e054269301e4bb739de7311a4c5be9b2ee60ca05dc5747e9e2883da28a4e0ab0"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.018.bin",
+          "offset": 150994944,
+          "bytes": 8388608,
+          "sha256": "246a4484e312896c71efdaaf18d91002b446e75ebab5e2f7e73b6c5eb9cce620"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.019.bin",
+          "offset": 159383552,
+          "bytes": 8388608,
+          "sha256": "7e69f296dad35e05d68a4d54cc2ed2f8f13d7c9b935ef6396099be9250da57ef"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.020.bin",
+          "offset": 167772160,
+          "bytes": 8388608,
+          "sha256": "d925b8f4b3bbac9ad9063523f6d2c07c6ca7f1f9cf985cd821304b195ad091d4"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.021.bin",
+          "offset": 176160768,
+          "bytes": 8388608,
+          "sha256": "d7525e24a631b0cb369bf35fc9e5e7b677907868d73f5ce93e763898ede2e1ad"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.022.bin",
+          "offset": 184549376,
+          "bytes": 8388608,
+          "sha256": "280270d3f07d10f283a80e437c7ee43f7216718e6f051cefc3d7d77a3c983c1d"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.023.bin",
+          "offset": 192937984,
+          "bytes": 8388608,
+          "sha256": "ea0e5454224e28fcdc1a21852319385ad65350593f4dc1d2a1a389c305c42013"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.024.bin",
+          "offset": 201326592,
+          "bytes": 8388608,
+          "sha256": "574e8da461658e65a1a1b8df784c677a52c34c69d7ae9cb6d266aed5261fdea4"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.025.bin",
+          "offset": 209715200,
+          "bytes": 8388608,
+          "sha256": "051c38c9223d180b64d2b7810eb47122ba8bf4b27f7f8a88445c68f49fe952be"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.026.bin",
+          "offset": 218103808,
+          "bytes": 8388608,
+          "sha256": "1900a83899197814a0f3d48aa17a9fd9db895f816a0088a5195318e68a6d024e"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.027.bin",
+          "offset": 226492416,
+          "bytes": 8388608,
+          "sha256": "420d4791142e87a592691e5b529372356cf8e15f572f916ab997942c16329556"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.028.bin",
+          "offset": 234881024,
+          "bytes": 8388608,
+          "sha256": "8b3309acf40c397d2495f1b6b8fb598f4425473b0f49df7ad0a6f19092699dce"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.029.bin",
+          "offset": 243269632,
+          "bytes": 8388608,
+          "sha256": "41e8599f82db8e13f3f68e9ff67425832a654369adcac675eb8f37402bade12b"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.030.bin",
+          "offset": 251658240,
+          "bytes": 8388608,
+          "sha256": "34dcae2830d7876e170fb6d505f82ee21e98816f2f2dabd7cee6240cd242e87f"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.031.bin",
+          "offset": 260046848,
+          "bytes": 8388608,
+          "sha256": "4740d4e7839934250eb42caaa16d2682c7878effef93cf651d864c116ded5baf"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.032.bin",
+          "offset": 268435456,
+          "bytes": 8388608,
+          "sha256": "51cf65df8739d2f4e55df725423520dc451f01bd69a5586b51fd933066613ee9"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.033.bin",
+          "offset": 276824064,
+          "bytes": 8388608,
+          "sha256": "c8eaf7d53fd5464c923f8b1393e55344e9b6bec932793f617d173b48570e441f"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.034.bin",
+          "offset": 285212672,
+          "bytes": 8388608,
+          "sha256": "9aea434652f471466fd76d66be5dfd5d935cd631f67fa5006ef3f9c61c3f4b97"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.035.bin",
+          "offset": 293601280,
+          "bytes": 8388608,
+          "sha256": "f826337dd6460e70daf13c53bbe3795625ec1f4a708b3988b0db02a71b4d9f8a"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.036.bin",
+          "offset": 301989888,
+          "bytes": 8388608,
+          "sha256": "c94143233610223cc576caf840b13c974e077fbbc173e5bee3738bbb19093504"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.037.bin",
+          "offset": 310378496,
+          "bytes": 8388608,
+          "sha256": "e1b0b5acf38d6e52c2ce4a25ee9d3cdb321cc43837edf92bc5db8a0c4be76ba9"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.038.bin",
+          "offset": 318767104,
+          "bytes": 8388608,
+          "sha256": "f1ba4ce074f79babe554ecf5643412623f5c7b8ba35c055297587841d16d18e5"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.039.bin",
+          "offset": 327155712,
+          "bytes": 8388608,
+          "sha256": "86649021b80ea43a2aa83d5f401503ca6310f1888f7a8b1829792a720acb772e"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.040.bin",
+          "offset": 335544320,
+          "bytes": 8388608,
+          "sha256": "7ffbc80cff1eda190ac400868636ab2b7193154e27a1f7e8bb16ec6de2f340b0"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.041.bin",
+          "offset": 343932928,
+          "bytes": 8388608,
+          "sha256": "7f42521fad2c8d8f040381a2f332e95cc357fdbe062ae617aae2c7344ff24cdb"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.042.bin",
+          "offset": 352321536,
+          "bytes": 8388608,
+          "sha256": "62dc0c2e159a2b4371bae83af986d7454e38198d56b2f41ea05fb4cca496398f"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.043.bin",
+          "offset": 360710144,
+          "bytes": 8388608,
+          "sha256": "efc93d3414b81ded197f469305f690c5b99485ddfe6b3d0b9777a70f8c048011"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.044.bin",
+          "offset": 369098752,
+          "bytes": 8388608,
+          "sha256": "79ce4aa8b0d04beb51da9323b046c0909e56c40969a9e2b0d9f21a9234ef1193"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.045.bin",
+          "offset": 377487360,
+          "bytes": 8388608,
+          "sha256": "665476b12fd02f4435356a696b03431bd4599491a8705799ef87abde0473e437"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.046.bin",
+          "offset": 385875968,
+          "bytes": 8388608,
+          "sha256": "dd903d12623adf7df3498aba4b959283e179b29eff9a930e15a07ccd1c6eb2a0"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.047.bin",
+          "offset": 394264576,
+          "bytes": 8388608,
+          "sha256": "40fd6d04390da416201936497c12801973694c0128519913d11668f5bc969854"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.048.bin",
+          "offset": 402653184,
+          "bytes": 8388608,
+          "sha256": "b8758e9c168267326182e3d1c2a689fd95edb9d8889c9b1aabdc830fbf01fd99"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.049.bin",
+          "offset": 411041792,
+          "bytes": 8388608,
+          "sha256": "810292935eb5c09caae468becb78b9ead950a271c4e9b882dd5a769e504f7db5"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.050.bin",
+          "offset": 419430400,
+          "bytes": 8388608,
+          "sha256": "b15887cc2248789176d764189c0d4fafdded68b4337d1ac5c0192524295d5cf3"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.051.bin",
+          "offset": 427819008,
+          "bytes": 8388608,
+          "sha256": "18cd10f32d83042e9dadb1e4d71f27b8c3560b90b66c71d2d9ff2ff243b099c4"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.052.bin",
+          "offset": 436207616,
+          "bytes": 8388608,
+          "sha256": "9a451235c048023bee4d5a6b84ee15442e764b12cd153fb8bff41c422d9c935f"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.053.bin",
+          "offset": 444596224,
+          "bytes": 8388608,
+          "sha256": "0040f88a8f092bdd599e46e550f6ddc80f9f72ea3d55c7bc6f60bc1f93d9c99e"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.054.bin",
+          "offset": 452984832,
+          "bytes": 8388608,
+          "sha256": "a68ec94d36dbc5d126458f72cf3bfb69fefd9e828ac45236c9e65582757e6958"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.055.bin",
+          "offset": 461373440,
+          "bytes": 8388608,
+          "sha256": "76618a42b65f26e3b0c9b50fbed1f7b06894ef66c368783c832f39a58ccf0f11"
+        },
+        {
+          "name": "build-preview-v2.data.unityweb.056.bin",
+          "offset": 469762048,
+          "bytes": 850428,
+          "sha256": "673b0a957395d47f27f5eee6b58c639469315f0eb32ea4a2210ec6e6f321ca7e"
+        }
+      ]
+    },
+    {
+      "name": "build-preview-v2.framework.js.unityweb",
+      "bytes": 83406,
+      "sha256": "86a8a35c5154a53d3135ad6c6ce051ba6d4c9e240c362cb3fa625afce86a6a35",
+      "parts": [
+        {
+          "name": "build-preview-v2.framework.js.unityweb.000.bin",
+          "offset": 0,
+          "bytes": 83406,
+          "sha256": "86a8a35c5154a53d3135ad6c6ce051ba6d4c9e240c362cb3fa625afce86a6a35"
+        }
+      ]
+    },
+    {
+      "name": "build-preview-v2.wasm.unityweb",
+      "bytes": 8873775,
+      "sha256": "589ad6466d6f5f8d196697846201b2c99deebc87e6a696a3550246d00f793cec",
+      "parts": [
+        {
+          "name": "build-preview-v2.wasm.unityweb.000.bin",
+          "offset": 0,
+          "bytes": 8388608,
+          "sha256": "9f412a93b3eaa5a1d85ec8ab9ceeee7022f135ab995672b2c194d9c3504ad27d"
+        },
+        {
+          "name": "build-preview-v2.wasm.unityweb.001.bin",
+          "offset": 8388608,
+          "bytes": 485167,
+          "sha256": "9c626a42299aac074f3e6f5e4e1cbe7786030b3da40d3f5cb34599110d8bd7a6"
+        }
+      ]
+    }
+  ]
+}
