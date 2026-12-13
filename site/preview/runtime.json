@@ -1,0 +1,10 @@
+{
+  "loader": "https://ice43.github.io/greytide-web-preview/runtime/preview-6ee4241eefbe/Build/build-preview-v2.loader.js",
+  "dataUrl": "https://ice43.github.io/greytide-web-preview/runtime/preview-6ee4241eefbe/Build/build-preview-v2.data.unityweb",
+  "frameworkUrl": "https://ice43.github.io/greytide-web-preview/runtime/preview-6ee4241eefbe/Build/build-preview-v2.framework.js.unityweb",
+  "codeUrl": "https://ice43.github.io/greytide-web-preview/runtime/preview-6ee4241eefbe/Build/build-preview-v2.wasm.unityweb",
+  "streamingAssetsUrl": "https://ice43.github.io/greytide-web-preview/runtime/preview-6ee4241eefbe/StreamingAssets",
+  "companyName": "启明星",
+  "productName": "灰潮远征军 · 网页试玩",
+  "productVersion": "preview-6ee4241eefbe"
+}

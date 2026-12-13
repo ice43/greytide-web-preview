@@ -1,0 +1,33 @@
+name: Verify the live browser trial
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install the pinned browser test runner
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Load the public release and play chapter six
+        env:
+          GREYTIDE_PLAYWRIGHT_PATH: playwright
+        run: node checks/verify-preview.cjs --public --oathbridge --entry-smoke
+      - name: Keep the browser test result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: greytide-public-trial-evidence
+          path: |
+            checks/five-chapter-preview-chrome-public-entry.json
+            checks/five-chapter-chrome-public-entry-preview-chapter-6.png
